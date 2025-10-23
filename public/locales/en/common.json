@@ -1,0 +1,52 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About"
+  },
+  "home": {
+    "title": "Welcome to React i18next Demo",
+    "subtitle": "URL Parameter-based Locale Detection",
+    "description": "This demo showcases react-i18next with URL parameter-based locale detection using React Context for state management.",
+    "features": {
+      "title": "Key Features",
+      "urlParams": "URL parameter detection (?wv_locale=en)",
+      "context": "React Context for global locale state",
+      "persistence": "localStorage for locale persistence",
+      "mockApi": "Mock API for locale detection",
+      "fallback": "Fallback to supported locales"
+    },
+    "currentLocale": "Current Locale",
+    "detectionSource": "Detection Source"
+  },
+  "about": {
+    "title": "About This Demo",
+    "description": "This application demonstrates how to implement internationalization using react-i18next with URL parameter-based locale detection.",
+    "approach": {
+      "title": "Our Approach",
+      "parameters": "Uses URL parameters instead of path routing",
+      "context": "Employs React Context for global state management", 
+      "storage": "Persists locale preferences in localStorage",
+      "api": "Fetches user locale from API when not specified"
+    },
+    "examples": {
+      "title": "Usage Examples",
+      "withoutLocale": "Without locale: /page → API detection → use detected locale",
+      "withLocale": "With locale: /page?wv_locale=en → use 'en'",
+      "unsupported": "Unsupported: /page?wv_locale=es → API fallback → use supported locale"
+    }
+  },
+  "language": {
+    "switcher": "Language Switcher",
+    "current": "Current",
+    "switch": "Switch to"
+  },
+  "pluralization": {
+    "item_one": "{{count}} item",
+    "item_other": "{{count}} items"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error occurred",
+    "retry": "Retry"
+  }
+}

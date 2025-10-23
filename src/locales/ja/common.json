@@ -1,0 +1,52 @@
+{
+  "nav": {
+    "home": "ホーム",
+    "about": "概要"
+  },
+  "home": {
+    "title": "React i18next デモへようこそ",
+    "subtitle": "URLパラメータベースのロケール検出",
+    "description": "このデモでは、React Contextによる状態管理を使用したURLパラメータベースのロケール検出機能を持つreact-i18nextを紹介しています。",
+    "features": {
+      "title": "主な機能",
+      "urlParams": "URLパラメータ検出（?wv_locale=en）",
+      "context": "グローバルロケール状態のReact Context",
+      "persistence": "ロケール永続化のためのlocalStorage",
+      "mockApi": "ロケール検出のためのモックAPI",
+      "fallback": "サポートされているロケールへのフォールバック"
+    },
+    "currentLocale": "現在のロケール",
+    "detectionSource": "検出ソース"
+  },
+  "about": {
+    "title": "このデモについて",
+    "description": "このアプリケーションでは、URLパラメータベースのロケール検出機能を持つreact-i18nextを使用した国際化の実装方法を示しています。",
+    "approach": {
+      "title": "私たちのアプローチ",
+      "parameters": "パスルーティングではなくURLパラメータを使用",
+      "context": "グローバル状態管理にReact Contextを採用",
+      "storage": "localStorageでロケール設定を永続化",
+      "api": "指定されていない場合はAPIからユーザーロケールを取得"
+    },
+    "examples": {
+      "title": "使用例",
+      "withoutLocale": "ロケールなし: /page → API検出 → 検出されたロケールを使用",
+      "withLocale": "ロケールあり: /page?wv_locale=en → 'en'を使用",
+      "unsupported": "未サポート: /page?wv_locale=es → APIフォールバック → サポートされたロケールを使用"
+    }
+  },
+  "language": {
+    "switcher": "言語スイッチャー",
+    "current": "現在",
+    "switch": "切り替え"
+  },
+  "pluralization": {
+    "item_one": "{{count}}個のアイテム",
+    "item_other": "{{count}}個のアイテム"
+  },
+  "common": {
+    "loading": "読み込み中...",
+    "error": "エラーが発生しました",
+    "retry": "再試行"
+  }
+}
